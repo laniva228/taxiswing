@@ -1,0 +1,20 @@
+USE taxi_db;
+
+INSERT INTO drivers (name, phone) VALUES
+                                      ('Алибек', '87001112233'),
+                                      ('Марат', '87002223344');
+
+INSERT INTO passengers (name, phone) VALUES
+                                         ('Алена', '87003334455'),
+                                         ('Дана', '87004445566');
+
+SELECT id, name FROM drivers;
+SELECT id, name FROM passengers;
+USE taxi_db;
+
+INSERT INTO trips (driver_id, passenger_id, from_address, to_address, price)
+VALUES
+    (1, 1, 'Абая 10', 'Достык 50', 1500),
+    (2, 2, 'Сатпаева 22', 'Аэропорт', 3200);
+
+SELECT * FROM trips;
